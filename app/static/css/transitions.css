@@ -1,0 +1,34 @@
+@media screen and (prefers-reduced-motion: reduce) {
+	* {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+@keyframes move-in-spring {
+    0% {
+        clip-path: circle(0% at var(--theme-button-cord));
+    }
+    60% {
+        clip-path: circle(70% at var(--theme-button-cord));
+    }
+    80% {
+        clip-path: circle(65% at var(--theme-button-cord));
+    }
+    100% {
+        clip-path: circle(150% at var(--theme-button-cord));
+    }
+}
+
+::view-transition-old(changing-theme) {
+    animation: none;
+	z-index: 9;
+}
+
+::view-transition-new(changing-theme) {
+    will-change: clip-path;
+    backface-visibility: hidden;
+    animation: 750ms both move-in-spring;
+	z-index: 10;
+}

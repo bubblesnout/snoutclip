@@ -1,0 +1,2 @@
+FLASK_APP=snoutclip.py
+FLASK_DEBUG=1

@@ -1,0 +1,203 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Localazy (https://localazy.com)\n"
+"Project-Id-Version: SnoutClip\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1) ? 0 : 1;\n"
+
+#: app/templates/user.html:11
+#, python-format
+msgid "%(numfollowers)s followers, %(numfollowing)s following"
+msgstr "%(numfollowers)s abonnés, %(numfollowing)s abonnements"
+
+#: app/templates/_clip.html:15
+#, python-format
+msgid "%(username)s &#128336; %(when)s"
+msgstr "%(username)s &#128336; %(when)s"
+
+#: app/forms.py:38
+msgid "About me"
+msgstr "À propos de moi"
+
+#: app/templates/500.html:4
+msgid "An unexpected error has occurred"
+msgstr "Une erreur inattendue s'est produite."
+
+#: app/templates/login.html:7
+msgid "Click to Register!"
+msgstr "Cliquez pour vous inscrire!"
+
+#: app/routes.py:74
+msgid "Congratulations, you are now a registered user!"
+msgstr "Félicitations, vous êtes désormais un utilisateur enregistré!"
+
+#: app/forms.py:54
+msgid "Description: "
+msgstr "Description: "
+
+#: app/routes.py:103 app/templates/edit_profile.html:5
+msgid "Edit Profile"
+msgstr "Modifier le profil"
+
+#: app/templates/user.html:13
+msgid "Edit your profile"
+msgstr "Modifier votre profil"
+
+#: app/forms.py:21
+msgid "Email"
+msgstr "E-mail"
+
+#: app/translate.py:16
+msgid "Error: the translation service failed."
+msgstr "Erreur: le service de traduction a échoué."
+
+#: app/translate.py:7 app/translate.py:9
+msgid "Error: the translation service is not configured."
+msgstr "Erreur: le service de traduction n’est pas configuré."
+
+#: app/routes.py:154 app/templates/base.html:26
+msgid "Explore"
+msgstr "Explorer"
+
+#: app/templates/404.html:4
+msgid "File Not Found"
+msgstr "Fichier introuvable"
+
+#: app/templates/user.html:18
+msgid "Follow"
+msgstr "Suivre"
+
+#: app/templates/base.html:23
+msgid "Home"
+msgstr "Accueil"
+
+#: app/routes.py:40
+msgid "Home Page"
+msgstr "Page d'accueil"
+
+#: app/routes.py:50
+msgid "Invalid username or password"
+msgstr "Nom d'utilisateur ou mot de passe invalide"
+
+#: app/templates/base.html:32
+msgid "Login"
+msgstr "Connexion"
+
+#: app/templates/base.html:39
+msgid "Logout"
+msgstr "Déconnexion"
+
+#: app/templates/_clipnav.html:5
+msgid "New Clips"
+msgstr "Nouveaux clips"
+
+#: app/templates/login.html:7
+msgid "New User?"
+msgstr "Nouvel utilisateur?"
+
+#: app/templates/_clipnav.html:10
+msgid "Older clips"
+msgstr "Clips plus anciens"
+
+#: app/forms.py:15 app/forms.py:22
+msgid "Password"
+msgstr "Mot de passe"
+
+#: app/__init__.py:27
+msgid "Please log in to access this page."
+msgstr "Veuillez vous connecter pour accéder à cette page."
+
+#: app/forms.py:34
+msgid "Please use a different email address."
+msgstr "Veuillez utiliser une autre adresse e-mail."
+
+#: app/forms.py:29 app/forms.py:50
+msgid "Please use a different username."
+msgstr "Veuillez utiliser un autre nom d'utilisateur."
+
+#: app/templates/base.html:36
+msgid "Profile"
+msgstr "Profil"
+
+#: app/forms.py:24 app/routes.py:76 app/templates/register.html:5
+msgid "Register"
+msgstr "S'inscrire"
+
+#: app/forms.py:16
+msgid "Remember Me"
+msgstr "Se souvenir de moi"
+
+#: app/forms.py:23
+msgid "Repeat Password"
+msgstr "Répéter le mot de passe"
+
+#: app/templates/_clip.html:28
+msgid "Show Original"
+msgstr "Afficher l&#39;original"
+
+#: app/forms.py:17 app/routes.py:57 app/templates/login.html:5
+msgid "Sign In"
+msgstr "Connexion"
+
+#: app/forms.py:11 app/forms.py:39 app/forms.py:55
+msgid "Submit"
+msgstr "Soumettre"
+
+#: app/templates/500.html:5
+msgid "The administrator has been notified. Sorry for the inconvenience!"
+msgstr "L'administrateur a été informé. Veuillez nous excuser pour ce désagrément!"
+
+#: app/forms.py:53
+msgid "Title: "
+msgstr "Titre: "
+
+#: app/templates/_clip.html:23
+msgid "Translate"
+msgstr "Traduire"
+
+#: app/templates/user.html:25
+msgid "Unfollow"
+msgstr "Ne plus suivre"
+
+#: app/routes.py:88 app/templates/user.html:8
+#, python-format
+msgid "User: %(username)s"
+msgstr "Utilisateur: %(username)s"
+
+#: app/routes.py:113 app/routes.py:134
+#, python-format
+msgid "User %(username)s not found."
+msgstr "Utilisateur %(username)s introuvable."
+
+#: app/forms.py:14 app/forms.py:20 app/forms.py:37
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+#: app/templates/base.html:9
+#, python-format
+msgid "Welcome to %(app_name)s"
+msgstr "Bienvenue sur %(app_name)s"
+
+#: app/routes.py:120 app/routes.py:141
+#, python-format
+msgid "You are following %(username)s!"
+msgstr "Vous suivez %(username)s!"
+
+#: app/routes.py:116
+msgid "You cannot follow yourself!"
+msgstr "Vous ne pouvez pas vous suivre vous-même!"
+
+#: app/routes.py:137
+msgid "You cannot unfollow yourself!"
+msgstr "Vous ne pouvez pas vous désabonner de vous-même!"
+
+#: app/routes.py:98
+msgid "Your changes have been saved."
+msgstr "Vos modifications ont été enregistrées."
+
+#: app/routes.py:34
+msgid "Your clip is now live!"
+msgstr "Votre clip est désormais en ligne!"

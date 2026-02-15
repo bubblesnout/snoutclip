@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="hero-section text-start">
+        <h1 class="hero-title">
+            <img src="{{ user.avatar(128) }}" class="profile-avatar">{{ user.username }}
+        </h1>
+        {% if user.last_seen %}
+            <p class="mb-1">
+                Last seen: {{ moment(user.last_seen).fromNow() }}
+            </p>
+        {% endif %}
+        <p class="mb-1">
+            {{ _('%(numfollowers)s followers, %(numfollowing)s following', numfollowers=user.followers_count(), numfollowing=user.following_count()) }}
+        </p>
+        {% if user.about_me %}
+            <p class="lead">
+                {{ user.about_me }}
+            </p>
+        {% endif %}
+        {% if user == current_user %}
+            <p><a href="{{ url_for('main.edit_profile') }}" class="btn btn-primary">{{_('Edit your profile')}}</a></p>
+        {% elif not current_user.is_following(user) %}
+            <p>
+                <form action="{{ url_for('main.follow', username=user.username) }}" method="post">
+                    {{ form.hidden_tag() }}
+                    {{ form.submit(value=_('Follow'), class='btn btn-primary') }}
+                </form>
+            </p>
+        {% else %}
+            <p>
+                <form action="{{ url_for('main.unfollow', username=user.username) }}" method="post">
+                    {{ form.hidden_tag() }}
+                    {{ form.submit(value=_('Unfollow'), class='btn btn-primary') }}
+                </form>
+            </p>
+        {% endif %}
+    </div>
+
+    <br />
+
+    <!-- 
+    <table class="table table-hover">
+        <tr valign="top">
+            <td><img src="{{ user.avatar(128) }}"></td>
+            <td>
+                <h1>{{ _('User: %(username)s', username=user.username) }}</h1>
+                {% if user.about_me %}<p>{{ user.about_me }}</p>{% endif %}
+                {% if user.last_seen %}<p>Last seen on: {{ moment(user.last_seen).format('LLL') }}</p>{% endif %}
+                <p>{{ _('%(numfollowers)s followers, %(numfollowing)s following', numfollowers=user.followers_count(), numfollowing=user.following_count()) }}</p>
+                {% if user == current_user %}
+                <p><a href="{{ url_for('main.edit_profile') }}" class="btn btn-primary">{{_('Edit your profile')}}</a></p>
+                {% elif not current_user.is_following(user) %}
+                <p>
+                    <form action="{{ url_for('main.follow', username=user.username) }}" method="post">
+                        {{ form.hidden_tag() }}
+                        {{ form.submit(value=_('Follow'), class='btn btn-primary') }}
+                    </form>
+                </p>
+                {% else %}
+                <p>
+                    <form action="{{ url_for('main.unfollow', username=user.username) }}" method="post">
+                        {{ form.hidden_tag() }}
+                        {{ form.submit(value=_('Unfollow'), class='btn btn-primary') }}
+                    </form>
+                </p>
+                {% endif %}
+            </td>
+        </tr>
+    </table>
+    <hr>
+    -->
+
+    <div class="clip-grid">
+        {% for clip in clips %}
+            {% include 'main/_clip.html' %}
+        {% endfor %}
+    </div>
+
+    <br />
+
+    {% include 'main/_clipnav.html' %}
+
+{% endblock %}

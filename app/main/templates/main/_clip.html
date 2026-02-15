@@ -1,0 +1,59 @@
+<div class="clip-card">
+    <div class="clip-thumbnail">
+        <div style="width: 100%; height: 100%;" class="d-flex align-items-center justify-content-center">
+            Video Here
+        </div>
+        <div class="clip-duration">1:15</div>
+    </div>
+    <div class="clip-info">
+        <div class="clip-user">
+            <img src="{{ clip.author.avatar(70) }}" class="clip-user-avatar" />
+            <a href="{{ url_for('main.user', username=clip.author.username) }}">{{ clip.author.username }}</a>
+        </div>
+        <h5 class="clip-title">{{ clip.title }}</h5>
+        <div class="clip-meta">
+            <span>🕐 {{ moment(clip.created_at).fromNow() }}</span>
+            <span>👁️ 8.2K</span>
+            <span>❤️ 654</span>
+            <span>💬 78</span>
+        </div>
+        <div class="mt-2">
+            <span class="badge badge-primary">Rocket League</span>
+            <span class="badge" style="background: var(--sc-success);">Speedrun</span>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<!-- KEEPING FOR REFERENCE
+<table class="table table-hover" {{ 'data-translate' if clip.language and clip.language != g.locale }} data-translate-type="clip" data-translate-id="{{ clip.id }}" data-translate-lang="{{ clip.language }}">
+    <tr>
+        <td width="70px">
+            <a href="{{ url_for('main.user', username=clip.author.username) }}">
+                <img src="{{ clip.author.avatar(70) }}" />
+            </a>
+        </td>
+        <td>
+            <h3 id="clip_title_{{clip.id}}" data-translate-me>{{ clip.title }}</h3>
+            <div>
+                VIDEO GOES HERE
+            </div>
+            {% set user_link %}<a href="{{ url_for('main.user', username=clip.author.username) }}">{{ clip.author.username }}</a>{% endset %}
+            <div>
+                <p>
+                    <b>{{ _('%(username)s &#128336; %(when)s', username=user_link, when=moment(clip.created_at).fromNow()) }}</b>
+                </p>
+            </div>
+            <div>
+                <p id="clip_desc_{{clip.id}}" data-translate-me data-translate-button>
+                    {{ clip.description }}
+                </p>
+            </div>
+            <br>
+        </td>
+    </tr>
+</table>
+-->

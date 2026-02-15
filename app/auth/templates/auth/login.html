@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% import "bootstrap_wtf.html" as wtf %}
+
+{% block content %}
+    <h1 class="hero-title">{{_('Sign In')}}</h1>
+    {{ wtf.quick_form(form) }}
+    <p>
+        <a href="{{ url_for('auth.reset_password_request') }}">{{_('Forgot Your Password? Click to Reset It')}}</a>
+    </p>
+    <p>{{_('New User?')}} <a href="{{ url_for('auth.register') }}" class="btn btn-primary">{{_('Click to Register!')}}</a></p>
+{% endblock %}

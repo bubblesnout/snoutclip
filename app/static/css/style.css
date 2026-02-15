@@ -1,0 +1,174 @@
+/*
+* {
+  transition: 0.3s ease !important;
+}
+*/
+
+.navbar-nav {
+    align-items: center;
+}
+
+/* ================================
+   SnoutClip Bootstrap Theme
+   Requires Bootstrap 5.3+
+================================ */
+
+/* ---------- Light Mode ---------- */
+:root[data-bs-theme="light"] {
+  --bs-body-bg: #F6F7FB;
+  --bs-body-color: #1E1E2E;
+
+  --bs-primary: #7C5CFF;
+  --bs-primary-rgb: 124, 92, 255;
+
+  --bs-secondary: #2ED3B7;
+  --bs-secondary-rgb: 46, 211, 183;
+
+  --bs-info: #5BC0EB;
+  --bs-success: #2ED3B7;
+  --bs-danger: #FF6B6B;
+  --bs-warning: #FFC857;
+
+  --bs-link-color: #7C5CFF;
+  --bs-link-hover-color: #6847E6;
+
+  --bs-border-color: #E3E6F0;
+  --bs-card-bg: #FFFFFF;
+
+  --bs-muted-color: #6B6F85;
+}
+
+/* ---------- Dark Mode ---------- */
+:root[data-bs-theme="dark"] {
+  --bs-body-bg: #0F1117;
+  --bs-body-color: #E6E8F2;
+
+  --bs-primary: #7C5CFF;
+  --bs-primary-rgb: 124, 92, 255;
+
+  --bs-secondary: #2ED3B7;
+  --bs-secondary-rgb: 46, 211, 183;
+
+  --bs-info: #5BC0EB;
+  --bs-success: #2ED3B7;
+  --bs-danger: #FF6B6B;
+  --bs-warning: #FFC857;
+
+  --bs-link-color: #9A85FF;
+  --bs-link-hover-color: #B5A6FF;
+
+  --bs-border-color: #262A3B;
+  --bs-card-bg: #161925;
+
+  --bs-muted-color: #9AA0B8;
+}
+
+/* ---------- Custom UI Enhancements ---------- */
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #6847E6;
+  --bs-btn-hover-border-color: #6847E6;
+}
+
+/* Cards (clips) */
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--bs-border-color);
+}
+
+/* Video thumbnails */
+.clip-thumbnail {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: #000;
+}
+
+/* Like / upvote button */
+.btn-like {
+  color: #FF5DA2;
+}
+
+.btn-like:hover {
+  color: #ff82b8;
+}
+
+/* Comments */
+.comment {
+  border-bottom: 1px solid var(--bs-border-color);
+  padding: 0.75rem 0;
+}
+
+/* PRIMARY */
+.btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--bs-primary);
+  --bs-btn-active-border-color: var(--bs-primary);
+}
+
+/* SECONDARY (Teal Mint) */
+.btn-outline-secondary {
+  --bs-btn-color: var(--bs-secondary);
+  --bs-btn-border-color: var(--bs-secondary);
+  --bs-btn-hover-color: #0F1117;
+  --bs-btn-hover-bg: var(--bs-secondary);
+  --bs-btn-hover-border-color: var(--bs-secondary);
+  --bs-btn-active-color: #0F1117;
+  --bs-btn-active-bg: var(--bs-secondary);
+  --bs-btn-active-border-color: var(--bs-secondary);
+}
+
+/* SUCCESS (same as secondary for SnoutClip) */
+.btn-outline-success {
+  --bs-btn-color: var(--bs-success);
+  --bs-btn-border-color: var(--bs-success);
+  --bs-btn-hover-color: #0F1117;
+  --bs-btn-hover-bg: var(--bs-success);
+  --bs-btn-hover-border-color: var(--bs-success);
+  --bs-btn-active-color: #0F1117;
+  --bs-btn-active-bg: var(--bs-success);
+  --bs-btn-active-border-color: var(--bs-success);
+}
+
+/* WARNING (Amber) */
+.btn-outline-warning {
+  --bs-btn-color: var(--bs-warning);
+  --bs-btn-border-color: var(--bs-warning);
+  --bs-btn-hover-color: #1E1E2E;
+  --bs-btn-hover-bg: var(--bs-warning);
+  --bs-btn-hover-border-color: var(--bs-warning);
+  --bs-btn-active-color: #1E1E2E;
+  --bs-btn-active-bg: var(--bs-warning);
+  --bs-btn-active-border-color: var(--bs-warning);
+}
+
+/* DANGER (Soft Red) */
+.btn-outline-danger {
+  --bs-btn-color: var(--bs-danger);
+  --bs-btn-border-color: var(--bs-danger);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--bs-danger);
+  --bs-btn-hover-border-color: var(--bs-danger);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--bs-danger);
+  --bs-btn-active-border-color: var(--bs-danger);
+}
+
+/* INFO (Teal variant, readable on dark) */
+.btn-outline-info {
+  --bs-btn-color: var(--bs-info);
+  --bs-btn-border-color: var(--bs-info);
+  --bs-btn-hover-color: #0F1117;
+  --bs-btn-hover-bg: var(--bs-info);
+  --bs-btn-hover-border-color: var(--bs-info);
+  --bs-btn-active-color: #0F1117;
+  --bs-btn-active-bg: var(--bs-info);
+  --bs-btn-active-border-color: var(--bs-info);
+}
